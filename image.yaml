@@ -3,7 +3,7 @@ schema_version: 1
 name: "arkmq-org/arkmq-org-broker"
 description: "ArkMQ Broker is a container image for running Apache Artemis messaging broker in containerized environments"
 version: "3.0.7"
-from: "registry.access.redhat.com/ubi9/openjdk-17@sha256:a4f760661961168493a79b44b4d2047a7a0b29a5cccd89168cfb469060abb99e"
+from: "registry.access.redhat.com/ubi9/openjdk-17@sha256:a575e6646348101484b12306ec47d26144d15ea2885f4d156cc5d8c5640c9869"
 
 labels:
   - name: "io.k8s.display-name"
